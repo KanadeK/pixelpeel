@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/pixelpeel/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/pixelpeel/actions/workflows/ci.yml)
 [![Deploy to GitHub Pages](https://github.com/KanadeK/pixelpeel/actions/workflows/pages.yml/badge.svg)](https://github.com/KanadeK/pixelpeel/actions/workflows/pages.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 [English](README.md) · [简体中文](README.zh-CN.md)
@@ -123,4 +123,4 @@ For vulnerabilities, follow [SECURITY.md](SECURITY.md) instead of posting sensit
 
 ## License
 
-Copyright © 2026 KanadeK. PixelPeel is released under the [MIT License](LICENSE).
+Copyright © 2026 KanadeK. PixelPeel is released under the [MITNC-1.0](LICENSE).
